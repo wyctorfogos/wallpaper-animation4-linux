@@ -70,3 +70,12 @@ O player decodifica o GIF inteiro uma vez ao iniciar (1 a 3 s) e guarda os quadr
 
 ## Limitações
 Só monitor principal, só X11, só GNOME Shell 3.36, e GIFs muito pesados usam bastante RAM (veja Desempenho). Se o shell recriar o fundo (ex.: ao conectar um monitor), reaplique o wallpaper. A miniatura do workspace no Activities ainda mostra a imagem original.
+
+## Demonstração
+GIF usado como wallpaper:
+
+![GIF do wallpaper](data/gif/gif-desktop-wallpaper.gif)
+
+Wallpaper aplicado, com o aplicativo aberto:
+
+![Wallpaper aplicado com o Gif Wallpaper aberto](data/images/Screenshot%20from%202027-01-01%2013-03-29.png)
