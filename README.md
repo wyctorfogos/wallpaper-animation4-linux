@@ -34,6 +34,22 @@ Abra **Gif Wallpaper** pelo menu de aplicativos, pelo ícone na Área de Trabalh
 - **Parar**: remove o wallpaper animado
 - Clique direito → *Excluir*: apaga o GIF da biblioteca
 
+### Exemplo: definir um GIF pelo terminal
+```bash
+# na raiz do projeto: guarde seus GIFs em ./data/gifs
+mkdir -p ./data/gifs
+GIF="$(realpath ./data/gifs/chuva.gif)"   # caminho absoluto: o player roda fora desta pasta
+
+# aplica como wallpaper (roda em segundo plano, sobrevive ao fechar o terminal)
+setsid gifwall-player "$GIF" >/dev/null 2>&1 &
+
+# opcional: marca como ativo, para o --autostart reaplicar no próximo login
+echo -n "$GIF" > ~/.local/share/gifwall/current.txt
+
+# para parar
+pkill -f gifwall.player
+```
+
 O wallpaper continua rodando mesmo depois de fechar a janela. Ao trocar de wallpaper, o novo player sobe por baixo do antigo e só então o antigo é encerrado, então não há intervalo sem GIF na tela.
 
 ## Onde ficam os dados
