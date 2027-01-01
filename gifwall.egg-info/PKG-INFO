@@ -1,0 +1,5 @@
+Metadata-Version: 2.1
+Name: gifwall
+Version: 0.1.0
+Summary: Animated GIF wallpapers for Linux (X11/GNOME)
+Requires-Python: >=3.8

@@ -1,0 +1,10 @@
+README.md
+pyproject.toml
+gifwall/__init__.py
+gifwall/app.py
+gifwall/player.py
+gifwall.egg-info/PKG-INFO
+gifwall.egg-info/SOURCES.txt
+gifwall.egg-info/dependency_links.txt
+gifwall.egg-info/entry_points.txt
+gifwall.egg-info/top_level.txt

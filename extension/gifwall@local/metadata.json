@@ -1,0 +1,6 @@
+{
+  "uuid": "gifwall@local",
+  "name": "Gif Wallpaper layer",
+  "description": "Puts the gifwall player window in the desktop background layer, below the desktop icons.",
+  "shell-version": ["3.36"]
+}

@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gifwall"
+version = "0.1.0"
+description = "Animated GIF wallpapers for Linux (X11/GNOME)"
+requires-python = ">=3.8"
+# PyGObject/GTK3 come from the system (see install.sh: venv uses --system-site-packages)
+
+[project.scripts]
+gifwall = "gifwall.app:main"
+gifwall-player = "gifwall.player:main"
+
+[tool.setuptools]
+packages = ["gifwall"]

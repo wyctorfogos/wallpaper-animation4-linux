@@ -1,0 +1,3 @@
+[console_scripts]
+gifwall = gifwall.app:main
+gifwall-player = gifwall.player:main
